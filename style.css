@@ -1,0 +1,180 @@
+:root {
+    --pink: #f6dbe2;
+    --green: #c2d772;
+    --light: #f6ffd3;
+    --rose: #f6c5c1;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    background: var(--light);
+    color: #555;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.nav__link {
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.nav__link:hover {
+    transform: scale(1.05);
+    text-shadow: 0 0 3px rgba(0,0,0,0.2);
+}
+
+.card, .form button {
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.form button:hover {
+    background: #e0a8a3;
+    transform: scale(1.02);
+    cursor: pointer;
+}
+
+.hero, .pet, .cards, .form, .map {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.pet p, .card h3, .pet h2, .hero h2, .cards p {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.5;
+}
+
+.hero h2 {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.form {
+    max-width: 500px;
+    width: 90%;
+}
+
+.contact__img, .pet__img, .card__img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.header {
+    background: var(--rose);
+    padding: 20px;
+    text-align: center;
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.nav__link {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.hero {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: var(--pink);
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.card__img, .pet__img, .contact__img {
+    width: 100%;
+    max-width: 350px;
+    height: 250px;
+    object-fit: cover;
+    border: 3px dashed var(--green);
+    border-radius: 12px;
+}
+
+.pet {
+    text-align: center;
+    padding: 20px;
+}
+
+.form {
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form input, .form textarea, .form button {
+    padding: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.form button {
+    background: var(--rose);
+    border: none;
+    color: white;
+    font-weight: bold;
+}
+
+.map {
+    width: 100%;
+    height: 450px;
+    border: 0;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+    .pet p, .hero h2, .card h3 {
+        padding: 0 15px;
+    }
+    .nav {
+        gap: 12px;
+    }
+}

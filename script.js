@@ -1,0 +1,10 @@
+
+document.addEventListener('DOMContentLoaded',()=>{
+ const form=document.getElementById('feedbackForm');
+ if(form){
+  form.addEventListener('submit',e=>{
+   e.preventDefault();
+   document.getElementById('msg').textContent='Сообщение успешно отправлено!';
+  });
+ }
+});
